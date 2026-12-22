@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hwagogshirts.com/sitemap.xml
-Sitemap: https://hwagogshirts.com/sitemap-pages.xml
 Sitemap: https://hwagogshirts.com/sitemap-index.xml
+
+Sitemap: https://hwagogshirts.com/sitemap-pages.xml
